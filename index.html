@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Byte</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar section-content">
+        <a href="#" class="nav-logo">
+            <h2 class="logo-text">Pixel Byte</h2>
+        </a>
+
+        <ul class="nav-menu">
+            <button id="menu-close-button" class="fas fa-times"></button>
+
+            <li class="nav-item"><a href="#" class="nav-link">Inicio</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">Sobre nosotros</a></li>
+            <li class="nav-item"><a href="#menu" class="nav-link">Proyectos</a></li>
+            <li class="nav-item"><a href="#equipo" class="nav-link">Equipo</a></li>
+            <li class="nav-item"><a href="#galeria" class="nav-link">Galeria</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contacto</a></li>
+        </ul>
+
+        <button id="menu-open-button" class="fas fa-bars"></button>
+    </nav>
+</header>
+
+<main>
+
+<!-- INICIO -->
+<section class="inicio-section">
+    <div class="section-content">
+        <div class="inicio-details">
+            <h2 class="title">Consultora</h2>
+            <h3 class="subtitle">Contactanos y llevamos tu proyecto al siguiente nivel</h3>
+            <p class="description">Bienvenido a Pixel Byte</p>
+            <div class="buttons">
+                <a href="#about" class="button order-now">Ver ahora</a>
+                <a href="#contact" class="button contact-us">Contactanos</a>
+            </div>
+        </div>
+        <div class="inicio-image-wrapper">
+            <img src="img/5.png" alt="Inicio" class="inicio-image">
+        </div>
+    </div>
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section class="about-section" id="about">
+    <div class="section-content">
+        <div class="about-image-wrapper">
+            <img src="img/4.png" alt="Sobre nosotros" class="about-image">
+        </div>
+        <div class="about-details">
+            <h2 class="section-title">Sobre nosotros</h2>
+            <p class="text">
+                Somos una consultora digital enfocada en desarrollo web, aplicaciones y diseño moderno.
+            </p>
+            <div class="social-link-list">
+                <a href="#" class="social-link"><i class="fa-regular fa-envelope"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROYECTOS -->
+<section class="menu-section" id="menu">
+    <h2 class="section-title">Nuestros proyectos</h2>
+    <div class="section-content">
+        <ul class="menu-list">
+            <li class="menu-item">
+                <img src="img/4.png" class="menu-image">
+                <h3 class="name">Proyecto web</h3>
+                <p class="text">Desarrollo de páginas web modernas.</p>
+            </li>
+            <li class="menu-item">
+                <img src="img/4.png" class="menu-image">
+                <h3 class="name">App móvil</h3>
+                <p class="text">Aplicaciones funcionales.</p>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="galeria-section" id="galeria">
+    <h2 class="section-title">Portafolio</h2>
+    <div class="section-content">
+        <ul class="galeria-list">
+            <li class="galeria-item"><img src="img/4.png" class="galeria-image"></li>
+            <li class="galeria-item"><img src="img/4.png" class="galeria-image"></li>
+            <li class="galeria-item"><img src="img/4.png" class="galeria-image"></li>
+            <li class="galeria-item"><img src="img/4.png" class="galeria-image"></li>
+            <li class="galeria-item"><img src="img/4.png" class="galeria-image"></li>
+            <li class="galeria-item"><img src="img/4.png" class="galeria-image"></li>
+        </ul>
+    </div>
+</section>
+<!-- EQUIPO -->
+<section class="equipo-section" id="equipo">
+    <h2 class="section-title">Grupo de trabajo</h2>
+    <div class="section-content">
+        <div class="slider-container swiper">
+            <div class="slider-wrapper">
+                <ul class="equipo-list swiper-wrapper">
+
+                    <li class="equipo swiper-slide">
+                        <img src="img/4.png" class="user-image">
+                        <h3 class="name">Laura Martinez</h3>
+                        <i class="feedback">Desarrolladora</i>
+                    </li>
+
+                    <li class="equipo swiper-slide">
+                        <img src="img/4.png" class="user-image">
+                        <h3 class="name">Elmer Flores</h3>
+                        <i class="feedback">Diseñador</i>
+                    </li>
+
+                    <li class="equipo swiper-slide">
+                        <img src="img/4.png" class="user-image">
+                        <h3 class="name">Ezequiel Toriaci</h3>
+                        <i class="feedback">Tester</i>
+                    </li>
+
+                    <li class="equipo swiper-slide">
+                        <img src="img/4.png" class="user-image">
+                        <h3 class="name">Leandro Vilchez</h3>
+                        <i class="feedback">Backend</i>
+                    </li>
+
+                    <li class="equipo swiper-slide">
+                        <img src="img/4.png" class="user-image">
+                        <h3 class="name">Emanuel Flores</h3>
+                        <i class="feedback">Frontend</i>
+                    </li>
+
+                </ul>
+
+                <div class="swiper-pagination"></div>
+                <div class="swiper-slide-button swiper-button-prev"></div>
+                <div class="swiper-slide-button swiper-button-next"></div>  
+            </div>
+        </div>
+    </div>
+</section>
+<!-- CONTACTO -->
+<section class="contact-section" id="contact">
+    <h2 class="section-title">contactanos</h2>
+    <div class="section-content">
+        <ul class="contact-info-list">
+            <li class="contact-info">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                <p>Calle 123, Buenos Aires</p>
+            </li>
+            <li class="contact-info">
+                <i class="fa-regular fa-envelope"></i>
+                <p>contacto@gmail.com</p>
+            </li>
+            <li class="contact-info">
+                <i class="fa-solid fa-phone"></i>
+                <p>11-1234-5678</p>
+            </li>
+            <li class="contact-info">
+                <i class="fa-regular fa-clock"></i>
+                <p>Lunes a viernes: 9:00 - 18:00</p>
+            </li> 
+            <li class="contact-info">
+                <i class="fa-regular fa-clock"></i>
+                <p>Domingo: abierto</p>
+            </li> 
+            <li class="contact-info">
+                <i class="fa-regular fa-clock"></i>
+                <p>Sábado: cerrado</p> 
+            </li>
+            <li class="contact-info">
+                <i class="fa-solid fa-globe"></i>
+                <p>www.pixelbyte.com</p>
+            </li>
+        </ul>
+        <form action="#" class="contact-form">
+            <input type="text" placeholder="asunto" class="form-input" required>
+            <input type="email" placeholder="email" class="form-input" required>
+            <textarea placeholder="Your message" class="form-input" required></textarea>
+            <button class="submit-button">enviar</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section">
+    <div class="section-content">
+        <p class="copyright-text">0206 tewcniid</p>
+        <div class="social-link-list">
+            <div class="social-link-list">
+                <a href="#" class="social-link">
+                    <i class="fa-regular fa-envelope"></i>
+                </a> 
+                <a href="#" class="social-link">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fa-brands fa-x-twiter"></i>
+                </a> 
+            </div>
+            <p class="policy-text">
+                <a href="https://termly.io/es/recursos/articulos/que-es-una-politica-de-privacidad/" class="policy-link"> Politica de privacidad</a>
+                <span class="separator">°</span>
+                <a href="https://www.mediasource.mx/glosario/refund-policy-politica-reembolso" class="policy-link"> Politica de reembolsos</a>
+            </p>
+        </div>
+    </div>
+</footer>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
